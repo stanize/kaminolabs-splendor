@@ -1,3 +1,9 @@
+-- SUPERSET: destructive full schema. Drops and recreates everything from scratch.
+-- Fresh database = run this file. Existing database = run supabase/subset_NN.sql files instead.
+-- Never run this against a database that holds data.
+drop table if exists splendor_games cascade;
+drop function if exists splendor_touch_updated_at() cascade;
+
 -- Splendor-clone schema (namespaced for a shared Supabase project)
 -- Run this in your Supabase project's SQL editor.
 
